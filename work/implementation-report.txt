@@ -1,0 +1,6 @@
+FREEDOM CLEANING — IMPLEMENTATION REPORT
+Dock order: Quote, Call, Home (center), Services, WhatsApp
+Radix: not installed — native controls
+No packages installed
+Quote: WhatsApp handoff only, no backend claim
+SPA rewrite required on static hosts

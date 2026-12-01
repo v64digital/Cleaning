@@ -1,0 +1,1339 @@
+﻿FREEDOM CLEANING â€” COMPLETE WEBSITE BUILD MASTER PROMPT
+Project root: C:\Cleaner\
+Work folder: C:\Cleaner\work\
+Primary reference website: https://anagocleaning.com/
+Brand / public website name: Freedom Cleaning
+Theme: Premium Orange Glass
+Primary UI / interaction reference: https://github.com/radix-ui/primitives
+
+======================================================================
+0. ROLE, MISSION, AND NON-NEGOTIABLE DELIVERY STANDARD
+======================================================================
+
+Act as a senior product designer, brand designer, UX architect, React
+front-end architect, accessibility specialist, SEO specialist, and
+quality-assurance engineer. Build a complete, polished, production-minded,
+multi-page commercial cleaning website for the brand FREEDOM CLEANING.
+
+This is a full website project, not a one-page mockup, not a landing-page
+only exercise, and not a generic template. Deliver a coherent information
+architecture, complete route system, reusable component architecture,
+detailed page content, responsive layouts, real interactions, and a
+consistent visual language.
+
+The finished experience should feel like a premium, established commercial
+cleaning company: confident, transparent, operationally dependable,
+professional, clean, modern, and easy to contact. Use Anago Cleaning
+Systems (https://anagocleaning.com/) as a high-level reference for the
+breadth of commercial cleaning services, facility types, service taxonomy,
+and conversion patterns. Do NOT clone its design, wording, logo, branding,
+images, claims, exact page copy, or proprietary material. Create an original
+Freedom Cleaning identity and original content.
+
+The site must be unusually rich in high-quality local SVG assets. Target
+150â€“200 unique, useful SVG files where practical; a smaller number is
+acceptable only when quality, licensing, accessibility, and relevance
+would otherwise suffer. Never create meaningless duplicates just to hit a
+count. Use the strongest icon library as the preferred source, with the
+alternatives listed below. All SVGs must be local project assets, not
+remote hotlinks.
+
+IMPORTANT WORKFLOW RULES:
+- Work only inside C:\Cleaner\work\ for generated website source and assets.
+- Project root is C:\Cleaner\.
+- Inspect the existing project before changing anything.
+- Preserve the existing framework, dependencies, scripts, and project setup.
+- Do not delete user files or replace existing configuration without need.
+- Do not install packages, run package-manager installs, change lockfiles,
+  or modify node_modules. If a required library is not already installed,
+  implement a graceful native alternative and report it.
+- Do not create a backend, API, database, CMS, authentication system,
+  payment system, CRM integration, or fake server endpoint.
+- This phase is a front-end website. Forms may validate locally and prepare
+  a WhatsApp message or mailto only when a real email is supplied later.
+- Do not claim a form was sent, a quote was requested, or a booking was
+  created unless a real connected service confirms it.
+- Do not invent company facts, legal details, service coverage, staff,
+  certifications, insurance, years in business, awards, testimonials,
+  client logos, prices, guarantees, response times, or business address.
+- Use clearly marked owner-confirmation placeholders wherever facts are
+  unknown. Do not publish those placeholders as if they were facts.
+- Keep contact information in one central configuration file.
+- Build the entire route architecture, but mark unconfirmed services,
+  locations, and claims as draft/hidden until owner approval.
+- No fake reviews, fake star ratings, fake client counts, fake statistics,
+  fabricated case studies, or false urgency.
+- No external competitor assets or competitor image downloads.
+- Use owner-supplied photos when available; otherwise use refined visual
+  placeholders and a documented image manifest. Do not generate stock
+  photography or download unrelated stock imagery.
+
+======================================================================
+1. BRAND IDENTITY AND CONTACT CONFIGURATION
+======================================================================
+
+Brand name: Freedom Cleaning
+Use the exact spelling and capitalization: "Freedom Cleaning".
+Do not append "Systems", "Group", "Services LLC", or another legal suffix
+unless the owner confirms it.
+
+Brand personality:
+- Professional, reliable, organized, calm, precise, approachable.
+- Premium but not pretentious.
+- Commercial-first unless the owner confirms residential cleaning.
+- Clear operational communication, dependable routines, visible care.
+- Avoid childish bubbles, cartoon cleaners, excessive sparkle effects,
+  overused stock cleaning clichÃ©s, or bargain-bin visual styling.
+
+Contact configuration:
+Create one central file, for example:
+src/config/site.ts
+
+Configure:
+- brandName = "Freedom Cleaning"
+- phoneDisplay = "+1 825-394-2382"
+- phoneHref = "tel:+18253942382"
+- whatsappHref = "https://wa.me/2348071038973"
+- email = "info@v64digital.com"
+- address = "" until owner supplies a verified address
+- serviceAreas = [] until owner confirms actual coverage
+- businessHours = [] until owner confirms schedule
+- socialLinks = {} until official profiles are supplied
+- canonicalSiteUrl = owner-confirmation placeholder until domain is known
+
+The phone and WhatsApp number above are the current project contact default.
+Keep them centralized and easy to replace. Do not scatter phone strings
+throughout components. Do not invent an email, street address, business
+hours, social accounts, or service territory.
+
+All phone actions must use the configured phone URI. All WhatsApp links
+must use the configured wa.me URL and open safely in a new tab where
+appropriate. Add a prefilled WhatsApp message that identifies the page or
+quote context, but do not include sensitive information in the URL.
+
+Use a consistent logo treatment. If no official logo is supplied, create
+an original typographic wordmark and a simple original abstract mark
+using local SVG. Do not imitate Anago's logo or any competitor identity.
+
+======================================================================
+2. VISUAL DIRECTION â€” PREMIUM ORANGE GLASS
+======================================================================
+
+Create a distinctive Orange Glass design system. The glass aesthetic must
+be elegant and restrained, not translucent everywhere and not difficult
+to read. The result should look premium on desktop and mobile.
+
+Suggested palette:
+- Deep charcoal / ink: #17191B
+- Warm near-black: #202326
+- Primary orange: #F47A20
+- Bright orange accent: #FF963D
+- Burnt orange: #C95B16
+- Soft cream: #FFF8F1
+- Warm white: #FFFFFF
+- Pale orange glass: rgba(255, 245, 235, 0.72)
+- Dark glass: rgba(28, 31, 34, 0.68)
+- Muted text: #6B625B
+- Border: rgba(80, 55, 35, 0.14)
+- Success / warning / error states must use accessible semantic colors,
+  not merely orange shades.
+
+Use CSS custom properties in a central theme file. Check color contrast
+for all text and controls. Never use low-contrast white text on pale orange.
+
+Glass language:
+- Frosted translucent surfaces for selected navigation, floating cards,
+  filters, callouts, quote panels, and mobile dock.
+- backdrop-filter blur only where supported; provide opaque fallback.
+- Thin warm borders, subtle highlights, soft ambient shadows.
+- Controlled translucency and layered depth.
+- Orange accent gradients used sparingly for CTAs, focus accents, and
+  decorative lighting.
+- Large radius on hero panels and feature cards; consistent radius scale.
+- Avoid excessive glow, heavy blur, neon orange, and glass on every section.
+- Keep body content on stable, readable surfaces.
+
+CSS philosophy:
+- Build a reusable token system for colors, spacing, type scale, radii,
+  shadows, glass surfaces, transitions, and responsive breakpoints.
+- Prefer CSS variables and component-level class naming.
+- Use fluid typography with clamp() where suitable.
+- Create deliberate hover, focus-visible, active, disabled, loading,
+  selected, and error states.
+- Respect prefers-reduced-motion.
+- Use lightweight CSS motion; no dependency installation.
+- Provide light and dark surface treatments where the page design benefits.
+- Make the mobile layout first-class, not a compressed desktop design.
+
+Typography:
+- Use a confident contemporary sans-serif system stack by default.
+- If an existing font is already configured, inspect and reuse it where
+  appropriate. Do not add a font package or external font dependency.
+- Strong editorial headings, compact labels, readable body copy.
+- Avoid oversized all-caps paragraphs.
+
+Layout:
+- Wide but controlled content containers.
+- Generous vertical rhythm.
+- Strong hero composition with clear hierarchy and primary CTA.
+- Modular service cards, industry cards, process steps, proof panels,
+  FAQ accordions, and quote conversion sections.
+- Use orange as an intentional brand accent, balanced by cream, charcoal,
+  and neutral surfaces.
+
+======================================================================
+3. RADIX PRIMITIVES â€” INTERACTION REFERENCE
+======================================================================
+
+Reference:
+https://github.com/radix-ui/primitives
+https://www.radix-ui.com/primitives
+https://www.radix-ui.com/primitives/docs/overview/introduction
+https://www.radix-ui.com/primitives/docs/guides/styling
+https://www.radix-ui.com/primitives/docs/overview/accessibility
+https://www.radix-ui.com/primitives/docs/components
+
+Use Radix UI Primitives as the preferred behavioral/accessibility reference
+for menus, dialogs, accordions, popovers, tabs, tooltips, select controls,
+checkboxes, radio groups, and other interactive UI.
+
+Do not assume Radix is installed. Inspect package.json and existing
+node_modules first. Since package installation is prohibited in this
+phase:
+- If Radix packages already exist, use the installed primitives.
+- If they do not exist, use semantic HTML and carefully implemented
+  accessible React controls.
+- Do not add package dependencies or modify lockfiles.
+- Do not copy Radix source code into the project.
+- The visual design must remain Freedom Cleaning's own orange-glass style.
+- Ensure keyboard navigation, focus management, accessible labels,
+  Escape behavior, and appropriate ARIA semantics.
+
+Use native HTML elements whenever they provide the best accessibility
+and simplest solution. Avoid building custom controls unnecessarily.
+
+======================================================================
+4. SVG-FIRST ASSET SYSTEM â€” 150 TO 200 UNIQUE LOCAL SVGs
+======================================================================
+
+The website must be SVG-rich. Build a curated library of approximately
+150â€“200 unique SVG assets, or as many high-quality unique assets as
+practical. SVGs must have a clear purpose: navigation, actions, service
+categories, facility types, equipment, cleaning processes, floor care,
+sanitation, quality control, communication, and original brand decoration.
+
+Preferred source:
+1. Iconify â€” https://iconify.design/
+   Preferred first stop for broad coverage and multiple professional icon
+   families. Select consistent families and maintain a coherent visual
+   style rather than mixing random styles.
+
+Alternatives:
+2. Lucide â€” https://lucide.dev/icons/
+3. Tabler Icons â€” https://tabler.io/icons
+4. Heroicons â€” https://heroicons.com
+5. Phosphor â€” https://phosphoricons.com
+6. Bootstrap Icons â€” https://icons.getbootstrap.com/
+7. Google Material Symbols â€” https://fonts.google.com/icons
+8. SVG Repo â€” https://www.svgrepo.com (only after checking each asset's
+   license and attribution requirements).
+
+Rules:
+- Prefer Iconify as the primary source. Use alternatives only for icons
+  unavailable in the preferred source or where the alternate is clearly
+  better.
+- Download or export individual SVG files into the local project.
+- Do not hotlink external SVG URLs.
+- Do not use emoji as icon replacements.
+- Do not use raster PNG icons when an SVG is suitable.
+- Do not use one generic SVG repeated with different filenames to inflate
+  the asset count.
+- Do not use icons from incompatible visual families without a deliberate
+  reason.
+- Optimize SVG markup: remove editor metadata, unnecessary groups,
+  excessive precision, and unused defs while preserving visual quality.
+- Preserve viewBox and scalable geometry.
+- Use currentColor where suitable for monochrome UI icons.
+- Add title/accessible naming when the SVG is meaningful content.
+- Decorative SVGs must be aria-hidden and not announced by screen readers.
+- Do not embed scripts, foreignObject, external references, or unsafe code.
+- Keep source attribution/license notes in docs/assets/SVG-LICENSES.md.
+- Keep an asset registry in src/assets/svg/registry.ts (or JSON).
+- Create docs/assets/SVG-INVENTORY.md listing filename, category, source,
+  license/attribution, intended usage, and whether decorative or semantic.
+- Keep SVGs grouped in descriptive folders, e.g.:
+  public/assets/svg/ui/
+  public/assets/svg/services/
+  public/assets/svg/facilities/
+  public/assets/svg/equipment/
+  public/assets/svg/process/
+  public/assets/svg/quality/
+  public/assets/svg/brand/
+  public/assets/svg/illustrations/
+
+Suggested inventory (target counts; do not duplicate):
+A. UI, navigation, and interaction â€” 30
+   menu, close, home, services, about, contact, phone, whatsapp, email,
+   arrow-right, arrow-up-right, chevron-down, chevron-left, chevron-right,
+   external-link, search, filter, plus, minus, check, check-circle,
+   info, alert, calendar, clock, location-pin, building, user, message,
+   quote, download, upload, accessibility, settings.
+
+B. Commercial cleaning services â€” 30
+   office-cleaning, janitorial, restroom-cleaning, breakroom-cleaning,
+   lobby-cleaning, workstation-cleaning, conference-room-cleaning,
+   glass-cleaning, window-cleaning, carpet-cleaning, hard-floor-care,
+   floor-stripping, floor-waxing, floor-polishing, tile-grout-cleaning,
+   disinfection, high-touch-cleaning, electrostatic-application,
+   day-porter, post-construction-cleaning, event-cleaning,
+   deep-cleaning, recurring-cleaning, move-in-cleaning, move-out-cleaning,
+   green-cleaning, odor-control, upholstery-cleaning, warehouse-cleaning,
+   facility-maintenance.
+
+C. Facility and industry categories â€” 25
+   corporate-office, medical-office, dental-clinic, school, university,
+   childcare, retail-store, shopping-center, restaurant, hospitality,
+   hotel, fitness-center, gym, warehouse, manufacturing, distribution,
+   apartment-building, condominium, property-management, government,
+   municipal-building, financial-institution, dealership, worship-space,
+   multi-tenant-building.
+
+D. Equipment and supplies â€” 20
+   vacuum, backpack-vacuum, floor-scrubber, floor-buffer, auto-scrubber,
+   mop, bucket, microfiber-cloth, spray-bottle, dispenser, cleaning-cart,
+   caution-sign, gloves, protective-mask, microfiber-mop, broom, squeegee,
+   carpet-extractor, pressure-washer (only if service confirmed),
+   supply-checklist.
+
+E. Process, quality, and communication â€” 20
+   walkthrough, site-assessment, custom-plan, schedule, checklist,
+   task-assignment, quality-inspection, audit, feedback, service-report,
+   communication, notification, team, training, secure-access,
+   key-management, supply-restock, issue-resolution, repeat-cycle,
+   quality-score (do not present a fake score).
+
+F. Brand / abstract / original illustrations â€” 15 to 25
+   original orange sparkle geometry, clean-surface line motif, building
+   outline, floor grid, airflow lines, clean-path motif, abstract shield,
+   checklist composition, circular service cycle, mop/floor line drawing,
+   commercial building facade, layered glass blobs, orange gradient
+   shapes, abstract motion strokes, subtle topographic/architectural grid.
+
+Create at least 8â€“12 original SVG illustrations rather than relying only
+on icon sets. Suggested original compositions:
+- Commercial building with clean-surface highlight.
+- Office floor plan / cleaning zone map.
+- Service cycle: assess â†’ plan â†’ clean â†’ inspect â†’ communicate.
+- Floor-care process illustration.
+- High-touch surface map.
+- Restroom cleaning zone illustration.
+- Day-porter service scene (generic and non-photorealistic).
+- Post-construction cleaning scene.
+- Equipment cart arrangement.
+- Facility inspection checklist.
+- Orange-glass abstract hero composition.
+- Building/facility type grid illustration.
+
+All SVG files must actually exist and be referenced in the site. Create
+the directories and inventory. If an icon source cannot be reached, do not
+fabricate a source attribution. Record it as an owner/developer-created
+original SVG if it was authored from scratch. If 150â€“200 suitable unique
+assets cannot be obtained within available time, deliver a smaller curated
+library, document the exact count, and do not claim the target was met.
+
+======================================================================
+5. IMAGE POLICY AND VISUAL CONTENT
+======================================================================
+
+No competitor photography. No Anago logos or images. No unlicensed
+photography. No fake team portraits, customer portraits, facilities,
+before/after images, or project photos.
+
+Create an image manifest:
+docs/assets/IMAGE-MANIFEST.md
+
+For every intended image include:
+- Suggested filename
+- Page / section
+- Subject and composition
+- Desktop crop
+- Mobile crop
+- Alt text draft
+- Owner-supplied / pending status
+
+Use restrained image placeholders that still look intentional:
+- Warm cream/charcoal panels with SVG illustrations.
+- Gradient glass surfaces.
+- Abstract building and equipment line art.
+- Clearly marked placeholder components in development only.
+Do not leave ugly broken-image icons or empty boxes in the design.
+
+Prepare image slots for:
+- Hero commercial facility / polished lobby.
+- Professional cleaning team at work (owner supplied).
+- Office environment.
+- Healthcare / medical office (only if service confirmed).
+- Education environment (only if service confirmed).
+- Retail / hospitality (only if service confirmed).
+- Warehouse / industrial facility (only if service confirmed).
+- Floor-care equipment and finished floors.
+- Detail shots: glass, carpet, hard floor, restroom, high-touch surfaces.
+- Team / company portrait (only if owner supplies real image).
+
+======================================================================
+6. COMPLETE WEBSITE INFORMATION ARCHITECTURE
+======================================================================
+
+Create a multi-page route architecture with reusable templates. Use
+React Router only if already installed; otherwise inspect the existing
+routing approach and use it. Do not install packages.
+
+PRIMARY NAVIGATION:
+- Home
+- Services
+- Industries
+- Our Process
+- About
+- Contact
+Primary CTA: Request a Quote
+
+Recommended sitemap:
+
+/
+  Home
+
+/about
+  About Freedom Cleaning
+  Mission / values (draft until owner confirms)
+  Our approach
+  What clients can expect
+
+/services
+  Services overview
+
+/services/commercial-cleaning
+  Commercial Cleaning
+
+/services/janitorial
+  Janitorial Services
+
+/services/office-cleaning
+  Office Cleaning
+
+/services/floor-care
+  Commercial Floor Care
+
+/services/carpet-cleaning
+  Commercial Carpet Cleaning
+
+/services/hard-floor-care
+  Hard Floor Maintenance
+
+/services/disinfection
+  Disinfection & High-Touch Cleaning
+
+/services/day-porter
+  Day Porter Services
+
+/services/post-construction
+  Post-Construction Cleaning
+
+/services/restroom-cleaning
+  Restroom Cleaning
+
+/services/breakroom-cleaning
+  Breakroom & Common-Area Cleaning
+
+/services/window-glass
+  Interior Glass & Window Cleaning (confirm scope)
+
+services may be marked "pending owner confirmation" and hidden from
+production navigation until verified. Never imply that every listed
+service is currently offered.
+
+ /industries
+  Industries overview
+
+/industries/offices
+  Office & Corporate Facilities
+
+/industries/healthcare
+  Healthcare & Medical Facilities (confirm capability and compliance)
+
+/industries/education
+  Schools & Educational Facilities
+
+/industries/retail
+  Retail & Shopping Centers
+
+/industries/hospitality
+  Hospitality & Hotels
+
+/industries/industrial
+  Industrial & Warehouse Facilities
+
+/industries/property-management
+  Property Management & Multi-Tenant Buildings
+
+/industries/fitness
+  Fitness & Recreation Facilities
+
+/industries/food-service
+  Restaurants & Food-Service Facilities (confirm)
+
+/industries/government
+  Government & Municipal Facilities (confirm)
+
+/process
+  Our Cleaning Process
+
+/quality
+  Quality Assurance & Communication (do not invent metrics)
+
+/service-areas
+  Service Areas (gated until owner provides approved coverage)
+
+/service-areas/:region
+  Regional landing template (only create published pages for confirmed
+  regions; never copy Anago territory pages)
+
+/portfolio
+  Work / Project Gallery (do not invent projects)
+
+/portfolio/:slug
+  Case study template (publish only with real owner-approved projects)
+
+/faqs
+  Frequently Asked Questions
+
+/request-quote
+  Request a Quote (primary conversion page)
+
+/contact
+  Contact Freedom Cleaning
+
+/careers
+  Careers (draft until real hiring process exists)
+
+/resources
+  Cleaning Resources / Insights (optional, no fabricated authors)
+
+/resources/:slug
+  Resource article template
+
+/privacy
+  Privacy Policy (legal review required)
+
+/terms
+  Terms of Use (legal review required)
+
+/accessibility
+  Accessibility Statement
+
+/404
+  Not Found
+
+Also implement a robust not-found route and a consistent page shell.
+If the project already has existing pages or routes, inspect and preserve
+useful work before adding or reorganizing.
+
+======================================================================
+7. HOMEPAGE â€” COMPLETE SECTION SPECIFICATION
+======================================================================
+
+The homepage must be a full premium experience with a clear conversion
+journey. Use this suggested order:
+
+1. Announcement strip (optional)
+   - Only use for real, owner-approved announcements.
+   - Otherwise omit.
+
+2. Header
+   - Original Freedom Cleaning wordmark.
+   - Main navigation.
+   - Request a Quote CTA.
+   - Mobile menu trigger.
+   - Sticky header with refined glass surface on scroll.
+   - Keyboard accessible and focus visible.
+
+3. Hero
+   - Large statement about professional commercial cleaning.
+   - Do not claim "number one", "trusted by thousands", "24/7", or
+     "guaranteed" without evidence.
+   - Suggested editable copy:
+     "A cleaner workplace. A better everyday."
+     Supporting line: "Commercial cleaning shaped around the way your
+     facility works."
+   - CTA: Request a Quote.
+   - Secondary action: Explore Services.
+   - Orange-glass hero composition with an original SVG building /
+     clean-surface illustration and image slot.
+   - Clear visual hierarchy, no excessive text.
+
+4. Trust / service principles strip
+   - Use principles rather than fake metrics:
+     "A plan built around your space"
+     "Consistent cleaning routines"
+     "Clear communication"
+     "Attention to the details"
+   - Do not display unverified numerical statistics.
+
+5. Services overview
+   - Show only services owner confirms.
+   - Initial draft cards can include commercial cleaning, janitorial,
+     office cleaning, floor care, carpet care, disinfection, day porter,
+     and post-construction cleaning, clearly controlled by a service
+     availability configuration.
+   - Each card includes unique SVG, title, concise description, link.
+
+6. Facility types / industries
+   - Office, healthcare, education, retail, hospitality, industrial,
+     property management, fitness.
+   - Mark each as pending until approved.
+   - Use a clean SVG icon grid.
+
+7. Why Freedom Cleaning
+   - Focus on practical value: planned routines, facility-aware scopes,
+     professional communication, adaptable schedules (only if confirmed),
+     attention to shared and high-use areas.
+   - Do not make unsupported claims about training, background checks,
+     insurance, certifications, or inspection frequency.
+
+8. Process preview
+   - Understand the facility.
+   - Define priorities and scope.
+   - Build a cleaning plan.
+   - Coordinate service.
+   - Review and refine.
+   - Phrase as a proposed service process; owner must confirm actual
+     operations before presenting as guaranteed company procedure.
+
+9. Quality / communication panel
+   - Explain how a clear scope, checklist, and feedback loop can work.
+   - Avoid fabricated software, dashboard, service reports, or response
+     promises.
+
+10. Image / visual showcase
+    - Owner-provided facility imagery only.
+    - Until then, use original SVG illustration panels.
+
+11. FAQ preview
+    - 4â€“6 concise FAQs, link to full FAQ page.
+
+12. Strong quote CTA
+    - Orange glass quote panel.
+    - "Let's build a cleaning plan around your facility."
+    - CTA to Request a Quote.
+    - Secondary phone and WhatsApp links.
+
+13. Footer
+    - Brand summary.
+    - Quick links.
+    - Service links only for confirmed offerings.
+    - Contact methods.
+    - Service area only if confirmed.
+    - Legal/accessibility links.
+    - Copyright year dynamically generated.
+
+======================================================================
+8. ABOUT PAGE
+======================================================================
+
+Build an About page with:
+- Hero: "A thoughtful approach to a cleaner workplace."
+- Brand introduction with editable, factual-safe copy.
+- Mission / vision / values sections only as proposed brand language,
+  clearly marked for owner approval before publication.
+- "How we work" section: listen, assess, plan, deliver, review.
+- Company image slot for a real team / facility photo.
+- CTA to request a quote.
+- No invented founding story, owner biography, employee count, years in
+  business, awards, certifications, or customer logos.
+- Avoid generic "family-owned" / "locally owned" claims unless confirmed.
+
+======================================================================
+9. SERVICES OVERVIEW AND SERVICE DETAIL TEMPLATE
+======================================================================
+
+Services overview:
+- Intro hero.
+- Filterable service grid if there are enough confirmed services.
+- Group services by routine cleaning, specialist floor care, sanitation,
+  and facility support.
+- Every card uses a relevant unique SVG.
+- Include a quote CTA.
+- Do not show unavailable services as active offerings.
+
+Service detail template:
+- Breadcrumbs.
+- Service-specific hero and illustration.
+- What the service covers (only verified scope).
+- Common tasks / areas (present as examples, not guaranteed included work).
+- Facility fit.
+- Scheduling considerations (no promises).
+- Related services.
+- FAQ accordion.
+- Quote CTA.
+- Unique page title, meta description, canonical route.
+- Structured content data in a central service registry.
+
+Build detail pages for the taxonomy listed in the sitemap, but gate each
+route/content record with `status: "draft"` or `published: false` until
+owner approval. Unknown routes should not imply active availability.
+
+Suggested service detail content modules:
+- Overview.
+- Typical areas.
+- Task examples.
+- Frequency options (only if confirmed; otherwise explain that schedules
+  are discussed during consultation).
+- Scope variables.
+- What to prepare for a walkthrough.
+- Related service links.
+- FAQ.
+- Request a quote.
+
+======================================================================
+10. INDUSTRIES OVERVIEW AND DETAIL PAGES
+======================================================================
+
+Industries overview:
+- Explain that facility type influences cleaning priorities.
+- Show industry cards with specific SVGs.
+- Use no fake client logos or named customer examples.
+- Mark unconfirmed industries as draft.
+
+Industry detail pages should be tailored, not copy/paste:
+- Office: workstations, shared spaces, meeting rooms, reception, restrooms.
+- Healthcare: only publish if the company confirms capability and relevant
+  procedures; never claim regulatory compliance or clinical-grade
+  disinfection without evidence.
+- Education: classrooms, corridors, restrooms, common areas; confirm.
+- Retail: sales floor, entrances, fitting rooms, public areas; confirm.
+- Hospitality: guest-facing areas and back-of-house; confirm.
+- Industrial: warehouse floors, break areas, offices; confirm.
+- Property management: common areas, lobbies, elevators, restrooms; confirm.
+- Fitness: changing rooms, equipment-touch points, floors; confirm.
+- Food service: confirm scope, food safety procedures, and limitations.
+- Government: publish only if the company confirms eligibility and
+  capability.
+
+Each page must contain:
+- Industry hero.
+- Operational cleaning priorities.
+- Example areas / task categories.
+- Relevant service links.
+- CTA.
+- FAQ relevant to the facility type.
+- Clear qualification that final scope is determined by walkthrough.
+
+======================================================================
+11. PROCESS PAGE
+======================================================================
+
+Create an illustrated, step-by-step process page:
+1. Initial conversation.
+2. Facility walkthrough / information gathering.
+3. Scope and priorities.
+4. Proposed cleaning plan.
+5. Scheduling and access coordination.
+6. Service delivery.
+7. Review and adjustments.
+
+Do not state that every step is already a formal company procedure until
+the owner confirms it. Use "A typical engagement can include..." or
+equivalent language.
+
+Add an original SVG process timeline. Each stage has a unique icon.
+Include practical questions the prospect can prepare:
+- Facility type and approximate size.
+- Address / service location (collected privately in the quote form).
+- Current cleaning challenges.
+- Areas needing attention.
+- Desired service frequency.
+- Access / scheduling constraints.
+- Special requirements.
+
+======================================================================
+12. QUALITY ASSURANCE AND COMMUNICATION PAGE
+======================================================================
+
+Create a credible, non-hype page explaining quality as a process:
+- Clear scope definition.
+- Task and priority alignment.
+- Communication channel.
+- Feedback capture.
+- Review and adjustment.
+- Documentation only if actually provided.
+
+Do not claim:
+- A proprietary app.
+- Live service tracking.
+- A guaranteed two-hour response.
+- A 10-step disinfection program.
+- A specific inspection cadence.
+- A quality score or measurable performance metric.
+unless the owner provides documentary evidence and approves the claim.
+
+Use an SVG checklist / inspection illustration and a simple sample
+checklist clearly labeled "Illustrative example â€” final checklist depends
+on the agreed scope."
+
+======================================================================
+13. SERVICE AREAS
+======================================================================
+
+Create a service-area landing page and reusable regional template, but
+do not publish city or region names until the owner confirms coverage.
+
+Do not copy Anago's service locations. The reference site has many
+franchise territories; those are not Freedom Cleaning service areas.
+
+Use a central configuration:
+serviceAreas: [
+  // owner-approved region objects only
+]
+
+Each region page must have:
+- Region title.
+- Confirmed city list.
+- Relevant cleaning services.
+- Facility types served.
+- Contact CTA.
+- Unique SEO metadata.
+- No fake office address or map pin.
+
+If service areas remain unknown, show a tasteful "Contact us to confirm
+coverage" panel rather than invented local SEO pages.
+
+======================================================================
+14. PORTFOLIO / PROJECT GALLERY
+======================================================================
+
+Build the architecture, but do not fabricate completed work.
+
+Portfolio overview:
+- Filter categories (only when real project content exists).
+- Project cards with owner-supplied images.
+- Project detail route template.
+- Project summary, facility type, challenge, agreed scope, approach,
+  outcome (only when documented and approved).
+- Before/after images only if authentic and approved.
+- No invented customer names, addresses, project dates, savings, or
+  measurable results.
+
+If no approved projects are supplied, show a development-only empty state
+or omit the portfolio link from public navigation. Never create fake
+projects to fill the grid.
+
+======================================================================
+15. FAQ PAGE
+======================================================================
+
+Build accessible accordion FAQs. Use Radix Accordion if installed;
+otherwise use native details/summary or a correct accessible pattern.
+
+Potential questions:
+- What types of facilities can Freedom Cleaning support?
+- How is a cleaning plan developed?
+- Can cleaning be scheduled outside normal business hours?
+- Are recurring and one-time services available?
+- What information is needed for a quote?
+- Can the scope be adjusted as facility needs change?
+- Do you provide cleaning supplies and equipment?
+- Which service areas do you cover?
+- How do you handle feedback or service concerns?
+- Can you provide specialized floor care?
+
+Answer only with confirmed company facts. Where unknown, use neutral
+language such as "Availability and scope are confirmed during the quote
+conversation." Do not promise evenings, weekends, supplies, one-time work,
+or specialized capabilities without owner confirmation.
+
+======================================================================
+16. REQUEST A QUOTE â€” PRIMARY CONVERSION EXPERIENCE
+======================================================================
+
+Create a polished quote page and a multi-step form with clear progress.
+The form should be accessible, mobile friendly, and resilient.
+
+Suggested fields:
+Step 1 â€” Contact:
+- First name (required)
+- Last name (optional unless owner prefers required)
+- Company / organization
+- Phone (required)
+- Email (optional until email workflow is configured)
+
+Step 2 â€” Facility:
+- Facility type (select)
+- Facility name (optional)
+- City / ZIP code (required)
+- Approximate square footage (optional ranges)
+- Number of floors / units (optional)
+
+Step 3 â€” Cleaning needs:
+- Services interested in (multi-select from confirmed services only)
+- Desired frequency (ask, do not promise availability)
+- Preferred schedule (day / evening / overnight / weekend / flexible)
+- Current challenges / notes
+
+Step 4 â€” Review:
+- Summary of entered information.
+- Consent checkbox for contact about this request.
+- Clear privacy note and link to privacy policy.
+- Submit / WhatsApp action.
+
+Form behavior:
+- Client-side validation.
+- Inline field errors and accessible announcements.
+- Preserve input while navigating between steps.
+- Do not store sensitive form data in localStorage.
+- No fake API endpoint or fake submission success.
+- If a real backend is not part of this phase, offer "Continue on WhatsApp"
+  using the configured WhatsApp link with an encoded summary, after
+  showing the user exactly what will be shared.
+- Provide a copy-details action as fallback.
+- Do not send email to an invented address.
+- Do not say "Your request has been submitted" when no service receives it.
+- If WhatsApp is opened, state accurately that the user must press Send
+  in WhatsApp to transmit the message.
+- Keep URL query parameters free of personal information.
+- Avoid collecting payment, health information, access codes, or
+  unnecessary sensitive data.
+
+Quote form must have clear labels, help text, keyboard focus, validation,
+error summary, progress state, and confirmation of the next user action.
+
+======================================================================
+17. CONTACT PAGE
+======================================================================
+
+Include:
+- Clear heading and concise invitation.
+- Phone link.
+- WhatsApp link.
+- Email only if verified.
+- Address / map only if verified.
+- Business hours only if verified.
+- Contact / quote form entry point.
+- Service coverage confirmation message.
+- A polished contact card using orange glass.
+
+Do not invent a map location, email, or address. If location is not
+provided, do not embed a map with a guessed pin.
+
+======================================================================
+18. CAREERS, RESOURCES, AND LEGAL
+======================================================================
+
+Careers:
+- Build a route template.
+- Keep unpublished until real positions, application method, and
+  employment details are supplied.
+- Do not invent job openings, wages, benefits, or hiring practices.
+
+Resources / Insights:
+- Optional editorial architecture with categories and article templates.
+- No fabricated author biographies, research, citations, or claims.
+- Do not generate large quantities of thin SEO articles.
+- Each article must provide genuine practical value and be reviewed.
+
+Privacy:
+- Create a clearly labeled draft requiring legal review.
+- Describe only data actually collected and actual form behavior.
+- Do not claim compliance with laws or certifications without review.
+
+Terms:
+- Draft template requiring legal review.
+- No fabricated company legal name, jurisdiction, or service terms.
+
+Accessibility:
+- Publish an honest accessibility statement.
+- Do not claim a formal audit or certification unless completed.
+
+======================================================================
+19. FIVE-ITEM MOBILE BOTTOM NAVIGATION â€” REQUIRED
+======================================================================
+
+Create a fixed five-item bottom navigation dock on mobile and small
+tablet layouts. Use a premium orange-glass surface, subtle border,
+comfortable safe-area padding, and clear active state.
+
+Exact item order:
+1. Quote â€” /request-quote
+2. Call â€” tel:+18253942382
+3. Home â€” / (visually emphasized centre item)
+4. Services â€” /services
+5. WhatsApp â€” https://wa.me/2348071038973
+
+Use a distinct local SVG icon for every item:
+- quote / clipboard-list
+- phone
+- home
+- sparkles / cleaning service
+- whatsapp / message-circle equivalent if a brand WhatsApp SVG is not
+  available from a licensed source
+
+The WhatsApp icon must not falsely imply official endorsement. Use a
+recognizable, correctly licensed icon or a simple message/phone icon.
+
+Dock requirements:
+- Exactly five items.
+- Centre Home item visually prominent but not oversized.
+- Active route indication with text and/or visual cue.
+- All items have accessible names.
+- Touch targets meet minimum accessible sizing.
+- Respect iOS safe-area inset.
+- Add bottom page padding so content is not hidden behind dock.
+- Hide or adapt dock on wide desktop layouts.
+- Ensure it does not cover form submit controls or cookie notices.
+- Do not use emoji.
+- Each icon is an actual local SVG file.
+
+Desktop footer should still contain a clear contact/quote CTA and full
+navigation. The five-item dock is a mobile navigation component, not a
+replacement for the desktop footer.
+
+======================================================================
+20. HEADER, FOOTER, AND NAVIGATION DETAILS
+======================================================================
+
+Header:
+- Original wordmark and mark.
+- Desktop nav with Services and Industries dropdowns only if accessible.
+- Quote CTA.
+- Mobile menu with focus management.
+- Sticky glass header with scroll state.
+- Correct route active state.
+- Escape closes menu.
+- Click outside closes popover where appropriate.
+- No hover-only interactions.
+
+Footer:
+- Brand wordmark.
+- Short factual-safe brand description.
+- Main navigation.
+- Confirmed services only.
+- Contact links.
+- WhatsApp.
+- Confirmed service area only.
+- Legal and accessibility links.
+- Copyright year generated dynamically.
+- Social icons only for verified official profiles.
+- All footer icons are local SVGs.
+
+======================================================================
+21. REACT / TYPESCRIPT SOURCE ARCHITECTURE
+======================================================================
+
+Adapt to the existing project structure. Suggested architecture:
+
+src/
+  app/
+    App.tsx
+    router.tsx
+    routeConfig.ts
+  assets/
+    svg/
+      registry.ts
+      ui/
+      services/
+      facilities/
+      equipment/
+      process/
+      quality/
+      brand/
+      illustrations/
+  components/
+    layout/
+      SiteHeader.tsx
+      DesktopNavigation.tsx
+      MobileMenu.tsx
+      MobileBottomDock.tsx
+      SiteFooter.tsx
+      PageShell.tsx
+      Breadcrumbs.tsx
+    ui/
+      Button.tsx
+      Icon.tsx
+      GlassCard.tsx
+      SectionHeading.tsx
+      Accordion.tsx
+      Dialog.tsx
+      Select.tsx
+      FormField.tsx
+      ProgressSteps.tsx
+      EmptyState.tsx
+    sections/
+      HeroSection.tsx
+      ServiceGrid.tsx
+      IndustryGrid.tsx
+      ProcessSteps.tsx
+      QuoteCTA.tsx
+      FAQPreview.tsx
+      ContactPanel.tsx
+  config/
+    site.ts
+    navigation.ts
+    services.ts
+    industries.ts
+    serviceAreas.ts
+    faqs.ts
+  data/
+    portfolio.ts
+    resources.ts
+  hooks/
+    useMediaQuery.ts (only if useful and implemented safely)
+    useReducedMotion.ts
+  pages/
+    HomePage.tsx
+    AboutPage.tsx
+    ServicesPage.tsx
+    ServiceDetailPage.tsx
+    IndustriesPage.tsx
+    IndustryDetailPage.tsx
+    ProcessPage.tsx
+    QualityPage.tsx
+    ServiceAreasPage.tsx
+    PortfolioPage.tsx
+    ProjectDetailPage.tsx
+    FAQPage.tsx
+    QuotePage.tsx
+    ContactPage.tsx
+    CareersPage.tsx
+    ResourcesPage.tsx
+    ResourceDetailPage.tsx
+    PrivacyPage.tsx
+    TermsPage.tsx
+    AccessibilityPage.tsx
+    NotFoundPage.tsx
+  styles/
+    tokens.css
+    global.css
+    glass.css
+    components.css
+    responsive.css
+  utils/
+    whatsapp.ts
+    validation.ts
+    seo.ts
+
+public/
+  assets/
+    svg/...
+
+docs/
+  assets/
+    SVG-INVENTORY.md
+    SVG-LICENSES.md
+    IMAGE-MANIFEST.md
+  OWNER-CONTENT-REQUIRED.md
+  ROUTE-MAP.md
+
+Architecture principles:
+- Strong TypeScript types for service, industry, FAQ, navigation, and
+  portfolio records.
+- Keep content data separate from presentation.
+- Centralize contact details and service availability.
+- Reuse components and page templates.
+- Use semantic HTML.
+- Avoid giant monolithic components.
+- Avoid `any` unless truly unavoidable and documented.
+- No dead routes or broken internal links.
+- Lazy-load page components if existing setup supports it.
+- Avoid overengineering state management.
+- No fake API client or placeholder backend service.
+- Do not introduce dependencies.
+
+======================================================================
+22. SEO, METADATA, AND STRUCTURED DATA
+======================================================================
+
+Implement:
+- Unique title and meta description for every published route.
+- Correct heading hierarchy.
+- Canonical URLs only after domain is confirmed.
+- Open Graph title/description/image placeholders.
+- Social preview image manifest.
+- Descriptive image alt text.
+- Internal links between services, industries, process, FAQs, and quote.
+- XML sitemap only for published, real routes.
+- robots.txt with sensible defaults; do not accidentally block the site.
+- Clean URL slugs.
+- Breadcrumb navigation.
+- No duplicate title tags.
+- No keyword stuffing.
+- No fake location pages or fake business address.
+
+Structured data:
+- Use LocalBusiness / ProfessionalService only after verified legal name,
+  address, phone, service area, and other applicable data are available.
+- Do not invent aggregateRating, review, priceRange, openingHours,
+  geo-coordinates, awards, or foundingDate.
+- Do not emit invalid or misleading schema.
+- FAQ schema only for visible FAQs and where current search-engine
+  guidelines allow.
+- Service schema only for confirmed services.
+- Use a central SEO helper and test rendered output.
+
+======================================================================
+23. ACCESSIBILITY AND USABILITY
+======================================================================
+
+Target WCAG 2.2 AA principles:
+- Semantic landmarks and heading hierarchy.
+- Keyboard-only navigation.
+- Visible focus ring on every interactive element.
+- Correct labels, descriptions, and error states.
+- Accessible dialog/menu/accordion patterns.
+- Sufficient color contrast.
+- Touch targets sized appropriately.
+- Skip-to-content link.
+- Reduced-motion support.
+- No information conveyed by color alone.
+- No auto-playing audio or video.
+- No flashing animation.
+- Decorative SVGs hidden from assistive technology.
+- Meaningful SVGs named appropriately.
+- Form errors announced to screen readers.
+- Avoid focus traps except in modal dialogs.
+- Preserve logical focus order.
+- Test zoom and text resizing.
+
+======================================================================
+24. RESPONSIVE DESIGN
+======================================================================
+
+Test at minimum:
+- 320px narrow mobile.
+- 360px mobile.
+- 390px mobile.
+- 430px mobile.
+- 768px tablet.
+- 1024px small desktop.
+- 1280px desktop.
+- 1440px wide desktop.
+- 1920px large desktop.
+
+Responsive requirements:
+- No horizontal overflow.
+- Hero content reflows gracefully.
+- Navigation changes cleanly to mobile menu.
+- Five-item dock remains usable.
+- Cards change columns deliberately.
+- Tables become readable cards or horizontal scroll where appropriate.
+- Forms are one-column on mobile.
+- Dialogs fit viewport.
+- Images use intentional object-position.
+- Buttons remain comfortably tappable.
+- Sticky elements do not cover content.
+
+======================================================================
+25. PERFORMANCE AND CODE QUALITY
+======================================================================
+
+- Avoid large unnecessary libraries.
+- Use SVGs efficiently and avoid huge inline path blobs repeated everywhere.
+- Use CSS for simple decorative shapes.
+- Lazy-load non-critical images.
+- Set image dimensions / aspect ratios to reduce layout shift.
+- Use responsive image guidance in IMAGE-MANIFEST.md.
+- Avoid unnecessary re-renders and deeply nested state.
+- Avoid console errors and warnings.
+- Avoid unstable list keys.
+- Avoid unhandled promise rejections.
+- Keep bundle impact low.
+- Respect existing build tooling.
+- No package installs or lockfile changes.
+- Do not create huge duplicate CSS files.
+- Keep components understandable and maintainable.
+
+======================================================================
+26. FUNCTIONAL QA AND ACCEPTANCE TESTS
+======================================================================
+
+Before completion, verify:
+- Existing project setup is preserved.
+- App starts using the existing documented command.
+- Every published route loads.
+- Every draft route is appropriately hidden or labeled in development.
+- Navigation works on desktop and mobile.
+- Header menu opens/closes with mouse and keyboard.
+- Five-item mobile dock has exactly five items and correct destinations.
+- Phone uses tel:+18253942382.
+- WhatsApp uses https://wa.me/2348071038973.
+- Quote form validates correctly.
+- Quote form never claims a submission was transmitted when it was not.
+- WhatsApp handoff shows the user what will be shared.
+- Copy-details fallback works if implemented.
+- No invented email/address/hours/service area.
+- No fake testimonials, stats, credentials, reviews, or portfolio.
+- All SVG references resolve to local assets.
+- SVG inventory count matches actual files.
+- No broken image paths.
+- No competitor assets or copied text.
+- No horizontal overflow at target viewport sizes.
+- Focus visibility and keyboard operation work.
+- Reduced-motion mode works.
+- No dead buttons or links.
+- No console errors.
+- No missing React keys.
+- SEO metadata unique for published routes.
+- Sitemap excludes drafts and unpublished placeholder pages.
+- Legal pages clearly require review.
+
+If tests or builds cannot be run, report exactly why. Never claim tests
+passed if they were not executed.
+
+======================================================================
+27. OWNER INPUT REQUIRED BEFORE PUBLIC LAUNCH
+======================================================================
+
+Create docs/OWNER-CONTENT-REQUIRED.md with a checklist for:
+- Official logo / brand assets.
+- Verified phone number and WhatsApp number.
+- Official email address.
+- Business legal name and address.
+- Domain name.
+- Actual service areas / cities.
+- Confirmed services.
+- Confirmed industries and facility types.
+- Cleaning schedules / availability.
+- Whether supplies and equipment are included.
+- Disinfection methods and any applicable approvals.
+- Insurance / licenses / certifications (only if applicable and verified).
+- Real team photographs.
+- Real facility photographs.
+- Approved project examples and client permissions.
+- Real testimonials and review permissions.
+- Privacy policy and terms reviewed by qualified counsel.
+- Careers information, if relevant.
+- Social media profiles.
+- Form delivery destination / backend decision.
+
+Do not block completion of the front-end architecture while waiting for
+these details. Use centralized configuration and clear unpublished states.
+
+======================================================================
+28. FINAL HANDOVER REPORT
+======================================================================
+
+At completion, provide a concise but detailed report:
+1. Project structure created / updated.
+2. Routes implemented.
+3. Components created.
+4. Contact configuration and WhatsApp behavior.
+5. Five-item mobile dock confirmation.
+6. Exact number of unique SVG files actually present.
+7. SVG sources and license documentation location.
+8. Original SVG illustrations created.
+9. Pages / services left unpublished pending owner confirmation.
+10. Any owner content still required.
+11. Commands to run the project.
+12. Build/test results (only those actually run).
+13. Any known limitations or unfinished tasks.
+
+Do not say "complete" if routes, SVG assets, or key interactions are
+missing. The goal is a substantial, polished, coherent Freedom Cleaning
+website with full architecture and an orange-glass design system.

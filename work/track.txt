@@ -1,0 +1,13 @@
+FREEDOM CLEANING — IMPLEMENTATION TRACKER
+Brand: Freedom Cleaning | Theme: Premium Orange Glass
+
+[x] No npm / node_modules changes
+[x] Central business config (phone/WhatsApp)
+[x] Orange glass design system
+[x] Routes: /, /about, /services, /services/:slug, /industries, /process, /faqs, /contact, /request-quote, /privacy, /terms, 404
+[x] Dock: Quote, Call, Home (center), Services, WhatsApp
+[x] Quote wizard with WhatsApp handoff
+[x] Native accessible controls
+[x] No invented facts, prices, credentials, areas
+
+OWNER STILL REQUIRED: email, address, areas, hours, real images, team, prices, insurance, legal review
