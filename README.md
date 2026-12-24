@@ -1,4 +1,4 @@
-# Cleaning
+﻿# Cleaning
 
 <p align="center">
   <img src="public/images/cleaning-logo.png" alt="Cleaning logo" width="180" />
@@ -18,7 +18,7 @@
 **GitHub:** [https://github.com/V64digital](https://github.com/V64digital)  
 **Built by:** V64 Digital
 
-**Source brand in repository:** Freedom Cleaning. **Live service network name:** Cleaning. The tagline is “Commercial cleaning shaped around the way your facility works.”
+**Source brand in repository:** Freedom Cleaning. **Live service network name:** Cleaning. The tagline is â€œCommercial cleaning shaped around the way your facility works.â€
 
 ## What this site does
 
@@ -30,7 +30,7 @@
 
 ## Technology
 
-React 19 · TypeScript 6 · Vite 8 · ESLint 10 · TypeScript ESLint · CSS · inline SVG
+React 19 Â· TypeScript 6 Â· Vite 8 Â· ESLint 10 Â· TypeScript ESLint Â· CSS Â· inline SVG
 
 ## Brand and assets
 
@@ -59,7 +59,7 @@ React 19 · TypeScript 6 · Vite 8 · ESLint 10 · TypeScript ESLint · CSS · i
 
 ## Social media
 
-- TikTok: [https://www.tiktok.com/@V64digital](https://www.tiktok.com/@V64digital)
+- TikTok: [https://www.tiktok.com/@v64digital0](https://www.tiktok.com/@v64digital0)
 - Facebook: [https://www.facebook.com/V64digital](https://www.facebook.com/V64digital)
 - YouTube: [https://www.youtube.com/@V64digital](https://www.youtube.com/@V64digital)
 - GitHub: [https://github.com/V64digital](https://github.com/V64digital)
@@ -89,3 +89,4 @@ You run npm yourself on your machine.
 ## Deploy
 
 Build with `npm run build`. Upload `dist/`. Static hosts need rewrite of all routes to `/index.html`. Review legal pages before publication.
+
